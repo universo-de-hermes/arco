@@ -20,11 +20,17 @@
 | **Filtro 2 — proyectos que SÍ** | Remodelación completa de apto/casa · cocinas · baños · closets y vestieres · diseño de interiores (planos/renders, sin obra) · decoración, mobiliario a medida e iluminación · locales comerciales u oficinas · arreglos pequeños |
 | **Filtro 2 — proyectos que NO** | Obra gris, ampliaciones, segunda planta · fachadas, terrazas, piscinas → **cierra cordial** (mismo trato que fuera de zona) |
 | Suministro | **Todo a costo** (materiales + mano de obra). Sin pedido mínimo ni máximo. |
-| Datos que pide Sacul | Barrio (filtro) · tipo de proyecto (filtro) · **dirección exacta** · **fotos del espacio** · nombre |
+| **Datos que pide Sacul** | Barrio (filtro) · tipo de proyecto (filtro) · **dirección exacta** · **fotos del espacio** · nombre |
 | NO pregunta | Estrato · presupuesto · propietario/arrendatario · urgencia · cómo nos conoció |
+| Flujo de datos | **Ciudad (fija: Barranquilla)** → barrio → proyecto → dirección exacta → fotos → nombre |
 | Precios | **Sacul nunca habla de plata.** Siempre: "el valor exacto lo da el arquitecto en la visita, sin compromiso." |
 | Cliente que no llega | **Nada automático.** Lo cuadra Juan directamente. Sacul no rastrea inasistencias (el recordatorio previo sí se mantiene). |
 | Casos raros | Sacul: **"un momento, te contacta un asesor"** + aviso por correo a Juan. Nunca improvisa respuestas raras. |
+| **Correo ARCO** | Una sola cuenta. Sacul manda ahí; Juan y Carlos la leen. Asunto indica para quién: *"Visita - Juan Diaz - [fecha]"* / *"Visita - Carlos Otero - [fecha]"*. |
+| **Correo ARCO** | **gerencia@arcoluxury.com** — única cuenta. Sacul manda ahí; Juan y Carlos la leen. Asunto: *"Visita - Juan Diaz - [fecha]"* / *"Visita - Carlos Otero - [fecha]"*. |
+| **Marca ARCO** | **Negro + Blanco** · Tipografía: **Montserrat** · Sin color de acento (si surge uno, se añade). |
+| **Logo** | `VECTOR ARCO LOGO.ps` (en carpeta del proyecto) |
+| **Meta Business ARCO** | *Pendiente: el hermano es dueño; Jota pedirá acceso. Si no existe, se crea y Jota administra.* |
 | Horario de atención | Sacul atiende **24/7** (asumido) |
 | Visitadores | **Juan Diaz** y **Arq. Carlos Otero** (2 agendas) |
 | Días de visita | Todos, excepto **jueves, domingo y festivos** |
@@ -78,7 +84,8 @@ Nada nuevo que inventar: es clonar, rebautizar y cambiar filtros, sedes, visitad
 ### Guion de Sacul, paso a paso
 
 1. Cliente escribe → **Sacul**: *"Hola, te habla Sacul de ARCO 👋 Hacemos remodelación y diseño de interiores. ¿En qué barrio queda el espacio?"*
-2. Cliente dice el barrio → **FILTRO 1 (barrio)**
+2. *"¿En qué ciudad estás?"* → fija **Barranquilla** (si dice otra → cierra cordial).
+3. Cliente dice el barrio → **FILTRO 1 (barrio)**
    - Fuera de los 10 → cierra cordial. **FIN.**
    - Dentro → sigue
 3. *"¿Qué necesitas hacer?"* → menú de proyectos → **FILTRO 2 (proyecto)**
@@ -101,7 +108,10 @@ Nada nuevo que inventar: es clonar, rebautizar y cambiar filtros, sedes, visitad
 | 8 | Si Sacul puede dar precios | ✅ |
 | 9 | Cliente que no llega / reagendamiento | ✅ |
 | 10 | Quién más contesta el chat · escalamiento a humano | ✅ |
-| 11 | Datos finales: correo destino, cels de Juan y Carlos, logo/colores, Meta Business de ARCO | ← **ahora** |
+| 11a | Correo ARCO | ✅ **gerencia@arcoluxury.com** |
+| 11b | Celulares visitadores | ✅ |
+| 11c | Logo / colores de ARCO | ✅ Negro + Blanco · Montserrat · **Logo: VECTOR ARCO LOGO.ps (en proyecto)** |
+| 11d | Meta Business de ARCO | ✅ **Pendiente de acceso** — el hermano es dueño; Jota pedirá acceso. Si no existe, se crea y Jota administra. |
 
 ---
 

@@ -1,0 +1,12 @@
+
+# Secretos y venv
+.venv/
+*.env
+!*.env.example
+vps_key
+
+# Secretos y venv
+.venv/
+*.env
+!*.env.example
+vps_key
